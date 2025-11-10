@@ -4,7 +4,7 @@ AI-powered Web Security Operations Platform - A comprehensive security monitorin
 
 ## Overview
 
-AIsecops is an open-source platform that provides real-time web security monitoring, automated threat detection, and AI-assisted incident response. It integrates Web Application Firewall (WAF), brute force protection, anomaly detection, and Retrieval-Augmented Generation (RAG) based security playbooks to create a complete security operations center for web applications.
+AIsecops provides real-time web security monitoring, automated threat detection, and AI-assisted incident response. It integrates Web Application Firewall (WAF), brute force protection, anomaly detection, and Retrieval-Augmented Generation (RAG) based security playbooks to create a complete security operations center for web applications.
 
 ## Features
 
@@ -256,30 +256,7 @@ The system includes markdown-based security playbooks in `rag/playbooks/`:
 
 Playbooks are automatically indexed and made available through the RAG assistant.
 
-## Contributing
 
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
-### Development Guidelines
-
-- Follow PEP 8 style guidelines
-- Add tests for new features
-- Update documentation for API changes
-- Use type hints in Python code
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## Support
-
-- **Issues**: GitHub Issues
-- **Documentation**: This README and inline code comments
-- **Community**: GitHub Discussions
 
 ## Roadmap
 
@@ -290,6 +267,4 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 - [ ] Kubernetes deployment manifests
 - [ ] REST API for external integrations
 
----
 
-**AIsecops** - Making web security intelligent and automated.
